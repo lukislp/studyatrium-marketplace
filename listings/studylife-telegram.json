@@ -3,8 +3,8 @@
   "name": "StudyAtrium for Telegram",
   "description": "A self-hosted Telegram bot for StudyAtrium: run the focus timer from chat, check today's hours and your next planned sessions, save quick notes, and get a reminder before each session starts. Each chat connects its own StudyAtrium account.",
   "developer": "lukislp",
-  "repository": "https://github.com/lukislp/studylife-telegram",
-  "homepage": "https://github.com/lukislp/studylife-telegram#readme",
+  "repository": "https://github.com/lukislp/studyatrium-telegram",
+  "homepage": "https://github.com/lukislp/studyatrium-telegram#readme",
   "requestedScopes": [
     "TimerState.Get",
     "TimerState.Save",
@@ -16,5 +16,5 @@
     "Sessions.Create"
   ],
   "install": "manual",
-  "setupUrl": "https://github.com/lukislp/studylife-telegram#1-register-the-client-on-your-studylife-instance"
+  "setupUrl": "https://github.com/lukislp/studyatrium-telegram#1-register-the-client-on-your-studyatrium-instance"
 }
