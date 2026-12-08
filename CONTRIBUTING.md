@@ -5,7 +5,7 @@
 Before opening a pull request, you should already have:
 
 1. Built your add-on against your **own** StudyAtrium instance, registering it via
-   [studylife-developers](https://github.com/lukislp/studylife-developers) (the same generic
+   [studyatrium-developers](https://github.com/lukislp/studyatrium-developers) (the same generic
    connect flow every other StudyAtrium satellite uses — see that repo's own README for the exact
    steps).
 2. Tested the full connect → consent → callback round trip end to end, against your own account.

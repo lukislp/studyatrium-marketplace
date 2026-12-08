@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/lukislp/studylife-marketplace/schema/manifest.schema.json",
+  "$id": "https://github.com/lukislp/studyatrium-marketplace/schema/manifest.schema.json",
   "title": "StudyAtrium Marketplace Listing",
   "type": "object",
   "additionalProperties": false,
