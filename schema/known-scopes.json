@@ -21,6 +21,7 @@
     "StudyPrograms.Get",
     "Metrics.GetSummary",
     "Metrics.GetAchievements",
+    "Settings.GetReminders",
     "WebhooksProxy.List",
     "WebhooksProxy.Create",
     "WebhooksProxy.Delete"
