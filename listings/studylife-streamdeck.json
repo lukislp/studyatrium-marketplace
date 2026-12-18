@@ -9,6 +9,7 @@
     "TimerState.Get",
     "TimerState.Save",
     "Metrics.GetSummary",
+    "Courses.GetAll",
     "Sessions.Create",
     "Sessions.GetHistory",
     "Notes.Create"
