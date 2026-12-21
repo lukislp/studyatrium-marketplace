@@ -2,7 +2,7 @@ import { readFileSync, readdirSync } from "node:fs";
 import assert from "node:assert/strict";
 import path from "node:path";
 import { describe, it } from "node:test";
-import fc from "fast-check";
+import * as fc from "fast-check";
 import { expectedId, installProblems, isManualInstall, listingProblems, unknownScopes } from "../scripts/listing-checks.mjs";
 
 const root = path.resolve(import.meta.dirname, "..");
